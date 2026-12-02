@@ -1,0 +1,14 @@
+-- Hands-on 2 dan 3: catatan dibuat di perangkat, jadi id memakai AUTOINCREMENT.
+CREATE TABLE Catatan (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  isi TEXT NOT NULL
+);
+
+getAll:
+SELECT * FROM Catatan ORDER BY id DESC;
+
+tambah:
+INSERT INTO Catatan(isi) VALUES (?);
+
+hapus:
+DELETE FROM Catatan WHERE id = ?;

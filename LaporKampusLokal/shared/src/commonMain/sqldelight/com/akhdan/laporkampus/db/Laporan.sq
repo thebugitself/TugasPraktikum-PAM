@@ -1,0 +1,29 @@
+CREATE TABLE LaporanEntity (
+  id INTEGER NOT NULL PRIMARY KEY,
+  judul TEXT NOT NULL,
+  lokasi TEXT NOT NULL,
+  status TEXT NOT NULL,
+  petugas TEXT
+);
+
+semua:
+SELECT * FROM LaporanEntity
+ORDER BY id DESC;
+
+byId:
+SELECT * FROM LaporanEntity WHERE id = ?;
+
+simpan:
+INSERT OR REPLACE INTO LaporanEntity
+VALUES (?, ?, ?, ?, ?);
+
+hapusSemua:
+DELETE FROM LaporanEntity;
+
+-- Server latihan (JSONPlaceholder) tidak menyimpan laporan baru. Id dari server < 1000,
+-- laporan yang dikirim dari aplikasi ini mulai 1000, jadi segarkan hanya menimpa yang dari server.
+hapusDariServer:
+DELETE FROM LaporanEntity WHERE id < 1000;
+
+idTerbesarLokal:
+SELECT COALESCE(MAX(id), 999) FROM LaporanEntity WHERE id >= 1000;
