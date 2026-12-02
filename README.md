@@ -8,6 +8,7 @@ Kumpulan tugas praktikum mata kuliah **Pengembangan Aplikasi Mobile (PAM)**, sem
 |---|---|---|
 | [`KMP1HelloWorld/`](./KMP1HelloWorld) | Hello World KMP | Android, iOS |
 | [`LaporKampusKtor/`](./LaporKampusKtor) | LaporKampus, Networking REST API dengan Ktor (P6) | Android, iOS |
+| [`LaporKampusPlatform/`](./LaporKampusPlatform) | LaporKampus, Fitur Khusus Platform: kamera, lokasi, notifikasi (P8) | Android, Desktop (JVM) |
 | [`MyProfileApp/`](./MyProfileApp) | Aplikasi Profil (Compose Multiplatform) | Android, Desktop (JVM) |
 | [`LaporKampus/`](./LaporKampus) | LaporKampus, Navigasi Antar Layar (P5) | Android, iOS |
 | [`NewsFeedSimulator/`](./NewsFeedSimulator) | Simulasi News Feed (Flow / StateFlow / Coroutines) | Android, iOS |
@@ -27,6 +28,10 @@ TugasPraktikum-PAM/
 ├── LaporKampusKtor/
 │   ├── androidApp/
 │   ├── iosApp/
+│   └── shared/
+├── LaporKampusPlatform/
+│   ├── androidApp/
+│   ├── desktopApp/
 │   └── shared/
 ├── MyProfileApp/
 │   ├── androidApp/
