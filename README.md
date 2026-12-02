@@ -9,6 +9,7 @@ Kumpulan tugas praktikum mata kuliah **Pengembangan Aplikasi Mobile (PAM)**, sem
 | [`KMP1HelloWorld/`](./KMP1HelloWorld) | Hello World KMP | Android, iOS |
 | [`LaporKampusKtor/`](./LaporKampusKtor) | LaporKampus, Networking REST API dengan Ktor (P6) | Android, iOS |
 | [`LaporKampusLokal/`](./LaporKampusLokal) | LaporKampus, Penyimpanan Lokal dan Offline-first dengan SQLDelight (P7) | Android, iOS |
+| [`LaporKampusAI/`](./LaporKampusAI) | LaporKampus, Integrasi AI dengan Gemini (P9) | Android, Desktop (JVM) |
 | [`LaporKampusPlatform/`](./LaporKampusPlatform) | LaporKampus, Fitur Khusus Platform: kamera, lokasi, notifikasi (P8) | Android, Desktop (JVM) |
 | [`MyProfileApp/`](./MyProfileApp) | Aplikasi Profil (Compose Multiplatform) | Android, Desktop (JVM) |
 | [`LaporKampus/`](./LaporKampus) | LaporKampus, Navigasi Antar Layar (P5) | Android, iOS |
@@ -33,6 +34,10 @@ TugasPraktikum-PAM/
 ├── LaporKampusLokal/
 │   ├── androidApp/
 │   ├── iosApp/
+│   └── shared/
+├── LaporKampusAI/
+│   ├── androidApp/
+│   ├── desktopApp/
 │   └── shared/
 ├── LaporKampusPlatform/
 │   ├── androidApp/
