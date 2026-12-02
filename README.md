@@ -8,6 +8,7 @@ Kumpulan tugas praktikum mata kuliah **Pengembangan Aplikasi Mobile (PAM)**, sem
 |---|---|---|
 | [`KMP1HelloWorld/`](./KMP1HelloWorld) | Hello World KMP | Android, iOS |
 | [`MyProfileApp/`](./MyProfileApp) | Aplikasi Profil (Compose Multiplatform) | Android, Desktop (JVM) |
+| [`LaporKampus/`](./LaporKampus) | LaporKampus, Navigasi Antar Layar (P5) | Android, iOS |
 | [`NewsFeedSimulator/`](./NewsFeedSimulator) | Simulasi News Feed (Flow / StateFlow / Coroutines) | Android, iOS |
 
 ## Struktur
@@ -15,6 +16,10 @@ Kumpulan tugas praktikum mata kuliah **Pengembangan Aplikasi Mobile (PAM)**, sem
 ```
 TugasPraktikum-PAM/
 ├── KMP1HelloWorld/
+│   ├── androidApp/
+│   ├── iosApp/
+│   └── shared/
+├── LaporKampus/
 │   ├── androidApp/
 │   ├── iosApp/
 │   └── shared/
