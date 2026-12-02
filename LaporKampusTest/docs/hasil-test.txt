@@ -1,0 +1,15 @@
+application line coverage: 64.5833%
+BUILD SUCCESSFUL in 13s
+LULUS   6 test  AiTest
+LULUS   2 test  GedungTerdekatTest
+LULUS   1 test  SharedCommonTest
+LULUS   5 test  ai.JudulDanPesanTest
+LULUS   8 test  data.JaringanTest
+LULUS   4 test  di.ModulAplikasiTest
+LULUS   7 test  ui.AsistenViewModelTest
+LULUS   5 test  ui.DaftarDetailViewModelTest
+LULUS   7 test  ui.FormFotoLokasiTest
+LULUS   5 test  ui.FormLaporanViewModelTest
+LULUS   6 test  ui.FormUiStateTest
+LULUS   7 test  ui.LayarUiTest
+TOTAL 63 test, semua lulus
